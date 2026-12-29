@@ -37,15 +37,15 @@ Most of what I build lives in private repositories. This is what it is.
 ## GitHub
 
 <p align="center">
-  <img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alitahoon&theme=tokyonight" alt="GitHub profile summary" />
+  <img width="495" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alitahoon&theme=tokyonight" alt="GitHub stats" />
 </p>
 
 <p align="center">
-  <img width="520" src="https://streak-stats.demolab.com?user=alitahoon&theme=tokyonight&hide_border=true&background=0D1117" alt="Commit streak" />
+  <img width="495" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=alitahoon&theme=tokyonight" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img width="700" src="https://github-readme-activity-graph.vercel.app/graph?username=alitahoon&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true&custom_title=Contributions" alt="Contribution graph" />
+  <img width="495" src="https://streak-stats.demolab.com?user=alitahoon&theme=tokyonight&hide_border=true&background=0D1117" alt="Commit streak" />
 </p>
 
 ## Contact
